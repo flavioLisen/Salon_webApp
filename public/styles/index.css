@@ -1,0 +1,78 @@
+body {
+    background-color: white;
+    color:#3204a7;
+    text-align: center;
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 2rem;
+}
+
+#masterDiv{
+    margin-top: 150px;
+}
+.card {
+    color: #32B6DC;
+    font-style: italic;
+    height: 300px;
+    width: 300px;
+    border: 2px solid #F17E64;
+    border-radius: 10px;
+    display: inline-block;
+    align-content: center;
+    margin: 10px 10px;
+    transition: 50ms;
+}
+.card:hover {
+    border: 2px solid #32B6DC;
+    cursor: pointer;
+}
+.card:active {
+    border: 2px solid #C14747;
+    cursor: pointer;
+    height: 320px;
+    width: 320px;
+    margin: 0px;
+}
+#Haircuts_Styling{
+    background-image: url('../pictures/hairstyles2.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#Nail_care{
+    background-image: url('../pictures/nail.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#Massage_therapy{
+    background-image: url('../pictures/massage.webp');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#Makeup_application{
+    background-image: url('../pictures/makeup.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#hair_rem{
+    background-image: url('../pictures/hairRemoval.webp');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+@media(max-width: 1670px) {    
+    #masterDiv{
+    margin-top: 0px;
+    }
+}
+@media(max-width: 730px) {    
+    #masterDiv{
+    margin-top: 0px;
+    }
+
+    h2,h3 {
+        font-size: 1.5rem;
+    }
+}
+
+
